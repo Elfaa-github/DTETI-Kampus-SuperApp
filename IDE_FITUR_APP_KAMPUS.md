@@ -30,7 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Cek Ketersediaan Ruang & Lab Kampus
+* **Deskripsi Singkat:** Fitur yang menampilkan status ketersediaan ruang kelas dan laboratorium DTETI secara real-time beserta jadwal pemakaiannya, sehingga mahasiswa dapat langsung mengetahui ruang mana yang sedang kosong untuk belajar atau mengerjakan tugas.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI
+* **Value Proposition:** Mempermudah mahasiswa menemukan ruang kosong tanpa perlu mengecek satu per satu, sehingga waktu lebih efisien dan pemanfaatan ruang kampus menjadi lebih optimal.
+* **Diajukan oleh:** 535709
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
